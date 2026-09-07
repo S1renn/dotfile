@@ -108,6 +108,7 @@ path=(
   $HOME/.fzf/bin
   /opt/nvim-linux-x86_64/bin
   /opt/Xilinx/Vivado/2018.3/bin
+
   $path
   )
 eval "$(dircolors -b ~/.config/dircolors)"
@@ -115,3 +116,5 @@ source <(fzf --zsh)
 #-----------alias-------------#
 alias lg='lazygit'
 alias pdf='xdg-open'
+
+
