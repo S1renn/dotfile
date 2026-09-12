@@ -117,4 +117,7 @@ source <(fzf --zsh)
 alias lg='lazygit'
 alias pdf='xdg-open'
 
+zstyle ':completion:*:descriptions' format '-- %d --'
 
+# Created by `pipx` on 2026-09-12 10:41:20
+export PATH="$PATH:/home/zs/.local/bin"
