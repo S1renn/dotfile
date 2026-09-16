@@ -121,3 +121,22 @@ zstyle ':completion:*:descriptions' format '-- %d --'
 
 # Created by `pipx` on 2026-09-12 10:41:20
 export PATH="$PATH:/home/zs/.local/bin"
+#for ysyx
+export NPC_HOME=/home/zs/project/ysyx-workbench/npc
+export EDITOR=nvim
+export VISUAL=nvim
+
+function y() {
+    local tmp cwd
+    tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+
+    command yazi "$@" --cwd-file="$tmp"
+
+    IFS= read -r -d '' cwd < "$tmp"
+
+    [ "$cwd" != "$PWD" ] &&
+        [ -d "$cwd" ] &&
+        builtin cd -- "$cwd"
+
+    command rm -f -- "$tmp"
+}
