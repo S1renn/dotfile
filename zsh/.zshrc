@@ -122,7 +122,9 @@ zstyle ':completion:*:descriptions' format '-- %d --'
 # Created by `pipx` on 2026-09-12 10:41:20
 export PATH="$PATH:/home/zs/.local/bin"
 #for ysyx
-export NPC_HOME=/home/zs/project/ysyx-workbench/npc
+export NPC_HOME=/home/zs/projects/ysyx-workbench/npc
+export AM_HOME=/home/zs/projects/ysyx-workbench/abstract-machine
+export NEMU_HOME=/home/zs/projects/ysyx-workbench/nemu
 export EDITOR=nvim
 export VISUAL=nvim
 
@@ -140,3 +142,4 @@ function y() {
 
     command rm -f -- "$tmp"
 }
+
